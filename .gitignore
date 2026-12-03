@@ -1,0 +1,27 @@
+# python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# audio stays local (third party recordings), only the clip lists are kept
+data/external/*/*
+!data/external/*/sources.csv
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.opus
+*.m4a
+
+# large files: model weights over 100 MB, spectrograms, embeddings
+models/*.keras
+!models/attn_pool.keras
+*.npy
+*.npz
+embeddings/
+data/processed/
+
+# credentials
+kaggle.json
+.env
