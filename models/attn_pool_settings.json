@@ -1,0 +1,21 @@
+{
+ "temperature": 1.29,
+ "threshold": 0.506,
+ "seed": 1,
+ "validation": {
+  "ASV real vs fake": 1.33,
+  "ASV real vs partly fake": 5.4,
+  "FoR real vs fake": 0.0,
+  "selection (mean of 3)": 2.24,
+  "ASV 1-window bags": 6.43,
+  "ASV 6-12 window bags": 1.05
+ },
+ "baseline_validation": {
+  "ASV real vs fake": 2.1,
+  "ASV real vs partly fake": 19.63,
+  "FoR real vs fake": 0.0,
+  "selection (mean of 3)": 7.24,
+  "ASV 1-window bags": 6.43,
+  "ASV 6-12 window bags": 0.23
+ }
+}
