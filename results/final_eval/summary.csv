@@ -1,0 +1,13 @@
+model,set,cond,threshold,clips,EER %,accuracy %,real called fake %,fakes missed %
+run 2,ASV eval,as recorded,0.5,69113,33.48,27.89,2.66,80.13
+run 2,ASV eval,phone copy,0.5,69113,36.07,31.89,4.08,75.5
+run 2,FoR test_clean,as recorded,0.5,1088,7.44,91.08,4.23,13.6
+run 2,FoR test_clean,phone copy,0.5,1088,18.93,78.86,6.07,36.21
+run 2,FoR test_opus,as recorded,0.5,1088,10.2,89.71,8.09,12.5
+run 2,FoR test_opus,phone copy,0.5,1088,20.77,79.41,13.05,28.12
+run 4,ASV eval,as recorded,0.58,69113,19.32,67.32,6.63,35.68
+run 4,ASV eval,phone copy,0.58,69113,23.02,73.79,18.52,27.1
+run 4,FoR test_clean,as recorded,0.58,1088,10.39,81.43,0.74,36.4
+run 4,FoR test_clean,phone copy,0.58,1088,17.46,72.98,2.21,51.84
+run 4,FoR test_opus,as recorded,0.58,1088,13.42,84.65,3.31,27.39
+run 4,FoR test_opus,phone copy,0.58,1088,22.61,74.36,7.72,43.57
