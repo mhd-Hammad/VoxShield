@@ -1,0 +1,7 @@
+,app rule (top 3),attention seed 0,attention seed 1,attention seed 2,attention mean
+ASV real vs fake,2.1,1.47,1.33,1.47,1.42
+ASV real vs partly fake,19.63,5.35,5.4,5.75,5.5
+FoR real vs fake,0.0,0.1,0.0,0.1,0.07
+selection (mean of 3),7.24,2.31,2.24,2.44,2.33
+ASV 1-window bags,6.43,6.43,6.43,6.43,6.43
+ASV 6-12 window bags,0.23,0.7,1.05,0.64,0.8
