@@ -1,0 +1,48 @@
+file,label,source,url,licence_note,sample_rate,duration_s
+fake_zeroshot_StyleTTS2_1.wav,fake,"StyleTTS2, zero-shot cloning, LibriTTS speaker (StyleTTS 2 demo page)",https://styletts2.github.io/wavs/LibriTTS/StyleTTS2/1221-135767-0014.wav,research demo sample,16000,7.4
+fake_zeroshot_StyleTTS2_2.wav,fake,"StyleTTS2, zero-shot cloning, LibriTTS speaker (StyleTTS 2 demo page)",https://styletts2.github.io/wavs/LibriTTS/StyleTTS2/5639-40744-0020.wav,research demo sample,16000,8.4
+fake_zeroshot_StyleTTS2_3.wav,fake,"StyleTTS2, zero-shot cloning, LibriTTS speaker (StyleTTS 2 demo page)",https://styletts2.github.io/wavs/LibriTTS/StyleTTS2/908-157963-0027.wav,research demo sample,16000,4.4
+fake_zeroshot_VallE_1.wav,fake,"VallE, zero-shot cloning, LibriTTS speaker (StyleTTS 2 demo page)",https://styletts2.github.io/wavs/LibriTTS/VallE/1221-135767-0014.wav,research demo sample,16000,7.1
+fake_zeroshot_VallE_2.wav,fake,"VallE, zero-shot cloning, LibriTTS speaker (StyleTTS 2 demo page)",https://styletts2.github.io/wavs/LibriTTS/VallE/5639-40744-0020.wav,research demo sample,16000,9.4
+fake_zeroshot_VallE_3.wav,fake,"VallE, zero-shot cloning, LibriTTS speaker (StyleTTS 2 demo page)",https://styletts2.github.io/wavs/LibriTTS/VallE/908-157963-0027.wav,research demo sample,16000,5.2
+fake_zeroshot_NaturalSpeech2_1.wav,fake,"NaturalSpeech2, zero-shot cloning, LibriTTS speaker (StyleTTS 2 demo page)",https://styletts2.github.io/wavs/LibriTTS/NaturalSpeech2/1221-135767-0014.wav,research demo sample,16000,8.5
+fake_zeroshot_NaturalSpeech2_2.wav,fake,"NaturalSpeech2, zero-shot cloning, LibriTTS speaker (StyleTTS 2 demo page)",https://styletts2.github.io/wavs/LibriTTS/NaturalSpeech2/5639-40744-0020.wav,research demo sample,16000,10.1
+fake_zeroshot_YourTTS_1.wav,fake,"YourTTS, zero-shot cloning, LibriTTS speaker (StyleTTS 2 demo page)",https://styletts2.github.io/wavs/LibriTTS/YourTTS/1221-135767-0014.wav,research demo sample,16000,5.7
+fake_zeroshot_YourTTS_2.wav,fake,"YourTTS, zero-shot cloning, LibriTTS speaker (StyleTTS 2 demo page)",https://styletts2.github.io/wavs/LibriTTS/YourTTS/5639-40744-0020.wav,research demo sample,16000,7.0
+fake_StyleTTS2_vctk_1.wav,fake,StyleTTS2_vctk (StyleTTS 2 demo page),https://styletts2.github.io/wavs/VCTK/StyleTTS2/p234_019.wav,research demo sample,22050,6.3
+fake_StyleTTS2_vctk_2.wav,fake,StyleTTS2_vctk (StyleTTS 2 demo page),https://styletts2.github.io/wavs/VCTK/StyleTTS2/p254_003.wav,research demo sample,22050,5.6
+fake_StyleTTS2_lj_1.wav,fake,StyleTTS2_lj (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LJSpeech/ID/StyleTTS2/00005.wav,research demo sample,22050,9.1
+fake_StyleTTS2_lj_2.wav,fake,StyleTTS2_lj (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LJSpeech/ID/StyleTTS2/00004.wav,research demo sample,22050,10.8
+fake_NaturalSpeech_lj_1.wav,fake,NaturalSpeech_lj (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LJSpeech/ID/NaturalSpeech/00005.wav,research demo sample,22050,8.8
+fake_NaturalSpeech_lj_2.wav,fake,NaturalSpeech_lj (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LJSpeech/ID/NaturalSpeech/00004.wav,research demo sample,22050,10.1
+fake_JETS_lj_1.wav,fake,JETS_lj (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LJSpeech/ID/JETS/00005.wav,research demo sample,22050,8.1
+fake_WaveNet_lj_1.wav,fake,WaveNet_lj vocoder (HiFi-GAN demo page),https://jik876.github.io/hifi-gan-demo/samples/ss/WN/ss_wn_1.wav,research demo sample,22050,7.0
+fake_WaveGlow_lj_1.wav,fake,WaveGlow_lj vocoder (HiFi-GAN demo page),https://jik876.github.io/hifi-gan-demo/samples/ss/WG/ss_wg_1.wav,research demo sample,22050,7.0
+fake_MelGAN_lj_1.wav,fake,MelGAN_lj vocoder (HiFi-GAN demo page),https://jik876.github.io/hifi-gan-demo/samples/ss/MG/ss_mg_1.wav,research demo sample,22050,7.0
+fake_HiFiGAN_lj_1.wav,fake,HiFiGAN_lj vocoder (HiFi-GAN demo page),https://jik876.github.io/hifi-gan-demo/samples/ss/HGAN_V1/ss_hgan_v1_1.wav,research demo sample,22050,7.0
+fake_HiFiGAN_vctk_unseen_1.wav,fake,HiFiGAN_vctk_unseen vocoder (HiFi-GAN demo page),https://jik876.github.io/hifi-gan-demo/samples/ms/HGAN_V1/ms_hgan_v1_1.wav,research demo sample,22050,8.3
+fake_Tacotron2_HiFiGAN_lj_1.wav,fake,Tacotron2_HiFiGAN_lj vocoder (HiFi-GAN demo page),https://jik876.github.io/hifi-gan-demo/samples/e2e/HGAN_V1_FT/e2e_hgan_v1_ft_1.wav,research demo sample,22050,5.4
+fake_VITS_vctk_1.wav,fake,"VITS multi-speaker, VCTK (VITS demo page)",https://jaywalnut310.github.io/vits-demo/wavs/ms_01_vits.wav,research demo sample,22050,1.5
+fake_VITS_vctk_2.wav,fake,"VITS multi-speaker, VCTK (VITS demo page)",https://jaywalnut310.github.io/vits-demo/wavs/ms_02_vits.wav,research demo sample,22050,3.0
+fake_piper_hfc_male_1.mp3,fake,Piper TTS voice en/en_US/hfc_male/medium,https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/hfc_male/medium/samples/speaker_0.mp3,Piper voice sample,22050,10.5
+fake_piper_john_1.mp3,fake,Piper TTS voice en/en_US/john/medium,https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/john/medium/samples/speaker_0.mp3,Piper voice sample,22050,11.4
+fake_piper_norman_1.mp3,fake,Piper TTS voice en/en_US/norman/medium,https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/norman/medium/samples/speaker_0.mp3,Piper voice sample,22050,10.3
+fake_piper_northern_english_male_1.mp3,fake,Piper TTS voice en/en_GB/northern_english_male/medium,https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/northern_english_male/medium/samples/speaker_0.mp3,Piper voice sample,22050,9.0
+real_LibriTTS_1.wav,real,LibriTTS recording (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LibriTTS/GT/1221-135767-0014.wav,CC BY 4.0 (LibriTTS),16000,7.1
+real_LibriTTS_2.wav,real,LibriTTS recording (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LibriTTS/GT/5639-40744-0020.wav,CC BY 4.0 (LibriTTS),16000,9.8
+real_LibriTTS_3.wav,real,LibriTTS recording (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LibriTTS/GT/908-157963-0027.wav,CC BY 4.0 (LibriTTS),16000,5.2
+real_LibriTTS_4.wav,real,LibriTTS recording (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LibriTTS/GT/4077-13754-0000.wav,CC BY 4.0 (LibriTTS),16000,4.8
+real_LibriTTS_ref_1.wav,real,LibriTTS_ref recording (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LibriTTS/Ref/1221-135767-0014.wav,CC BY 4.0 (LibriTTS),16000,3.0
+real_LibriTTS_ref_2.wav,real,LibriTTS_ref recording (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LibriTTS/Ref/5639-40744-0020.wav,CC BY 4.0 (LibriTTS),16000,3.0
+real_LibriTTS_ref_3.wav,real,LibriTTS_ref recording (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LibriTTS/Ref/908-157963-0027.wav,CC BY 4.0 (LibriTTS),16000,3.0
+real_VCTK_1.wav,real,VCTK recording (StyleTTS 2 demo page),https://styletts2.github.io/wavs/VCTK/GT/p234_019.wav,CC BY 4.0 (VCTK),22050,5.5
+real_VCTK_2.wav,real,VCTK recording (StyleTTS 2 demo page),https://styletts2.github.io/wavs/VCTK/GT/p254_003.wav,CC BY 4.0 (VCTK),22050,6.1
+real_LJSpeech_1.wav,real,LJSpeech recording (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LJSpeech/ID/GT/00005.wav,public domain (LJSpeech),22050,8.5
+real_LJSpeech_2.wav,real,LJSpeech recording (StyleTTS 2 demo page),https://styletts2.github.io/wavs/LJSpeech/ID/GT/00004.wav,public domain (LJSpeech),22050,9.9
+real_VCTK_unseen_1.wav,real,"VCTK recording, unseen speakers (HiFi-GAN demo page)",https://jik876.github.io/hifi-gan-demo/samples/ms/GT/ms_gt_1.wav,CC BY 4.0 (VCTK),22050,8.3
+real_VCTK_unseen_2.wav,real,"VCTK recording, unseen speakers (HiFi-GAN demo page)",https://jik876.github.io/hifi-gan-demo/samples/ms/GT/ms_gt_2.wav,CC BY 4.0 (VCTK),22050,8.8
+real_VCTK_vitsdemo_1.wav,real,VCTK recording (VITS demo page),https://jaywalnut310.github.io/vits-demo/wavs/ms_01_gt.wav,CC BY 4.0 (VCTK),22050,1.4
+real_VCTK_vitsdemo_2.wav,real,VCTK recording (VITS demo page),https://jaywalnut310.github.io/vits-demo/wavs/ms_02_gt.wav,CC BY 4.0 (VCTK),22050,3.0
+real_osr_uk_8k_1.wav,real,"Open Speech Repository, British English Harvard sentences, 8 kHz",https://www.voiptroubleshooter.com/open_speech/british/OSR_uk_000_0020_8k.wav,free for testing,8000,40.0
+real_osr_uk_8k_2.wav,real,"Open Speech Repository, British English Harvard sentences, 8 kHz",https://www.voiptroubleshooter.com/open_speech/british/OSR_uk_000_0021_8k.wav,free for testing,8000,38.4
+real_osr_uk_8k_3.wav,real,"Open Speech Repository, British English Harvard sentences, 8 kHz",https://www.voiptroubleshooter.com/open_speech/british/OSR_uk_000_0022_8k.wav,free for testing,8000,39.0
