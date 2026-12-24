@@ -56,7 +56,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Download `run4_phoneband.keras` (123 MB) from [Releases](https://github.com/mhd-Hammad/VoxShield/releases) into `models/`, then start the app:
+Download `voxshield-v1.0.keras` (123 MB, the run 4 model) from [Releases](https://github.com/mhd-Hammad/VoxShield/releases) into `models/`, then start the app:
 
 ```bash
 python app.py                     # opens http://127.0.0.1:7860

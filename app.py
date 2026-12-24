@@ -21,7 +21,7 @@ import matplotlib.pyplot as plt
 # ---------------------------------------------------------------------------
 HERE       = os.path.dirname(os.path.abspath(__file__))
 # run 4 = FoR + ASVspoof + phone-band fix (notebook 12); env var lets us compare with older runs
-MODEL_FILE = os.path.join(HERE, "models", os.environ.get("VOX_MODEL", "run4_phoneband.keras"))
+MODEL_FILE = os.path.join(HERE, "models", os.environ.get("VOX_MODEL", "voxshield-v1.0.keras"))
 TRIM_EDGES = os.environ.get("VOX_TRIM", "1") == "1"   # cut start/end silence like the run 3/4 training data
 TRIM_DB    = 40                                        # same top_db as notebook 10
 
