@@ -1,0 +1,19 @@
+fake,featureset,split,model,auc,eer,n
+freevc24,all_trivial,speaker_disjoint,logreg,1.0,0.0,4398
+freevc24,all_trivial,speaker_disjoint,hgb,1.0,0.0,4398
+freevc24,no_samplerate_feats (16k-resampled bandwidth only),speaker_disjoint,logreg,1.0,0.0,4398
+freevc24,no_samplerate_feats (16k-resampled bandwidth only),speaker_disjoint,hgb,0.9811012360211888,0.025214537963507956,4398
+freevc24,no_level_no_samplerate (as if loudness-normalised + resampled),speaker_disjoint,logreg,0.9999187757504415,0.0022357268981753986,4398
+freevc24,no_level_no_samplerate (as if loudness-normalised + resampled),speaker_disjoint,hgb,0.9883175397292524,0.03056739258387288,4398
+xtts_v2,all_trivial,speaker_disjoint,logreg,1.0,0.0,4398
+xtts_v2,all_trivial,speaker_disjoint,hgb,1.0,0.0,4398
+xtts_v2,no_samplerate_feats (16k-resampled bandwidth only),speaker_disjoint,logreg,0.9707748675691583,0.0942336668628605,4398
+xtts_v2,no_samplerate_feats (16k-resampled bandwidth only),speaker_disjoint,hgb,1.0,0.0,4398
+xtts_v2,no_level_no_samplerate (as if loudness-normalised + resampled),speaker_disjoint,logreg,0.9696168334314302,0.09220364920541493,4398
+xtts_v2,no_level_no_samplerate (as if loudness-normalised + resampled),speaker_disjoint,hgb,1.0,0.0,4398
+all,all_trivial,speaker_disjoint,logreg,0.9999997057092407,0.0005442907592701314,5398
+all,all_trivial,speaker_disjoint,hgb,1.0,0.0,5398
+all,no_samplerate_feats (16k-resampled bandwidth only),speaker_disjoint,logreg,0.9853541789287816,0.06284196586227189,5398
+all,no_samplerate_feats (16k-resampled bandwidth only),speaker_disjoint,hgb,0.9998894938198941,0.0013385815185402907,5398
+all,no_level_no_samplerate (as if loudness-normalised + resampled),speaker_disjoint,logreg,0.9893896409652737,0.05472189523248973,5398
+all,no_level_no_samplerate (as if loudness-normalised + resampled),speaker_disjoint,hgb,0.9989607121836375,0.00851721600941728,5398

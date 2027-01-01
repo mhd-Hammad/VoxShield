@@ -1,0 +1,73 @@
+task,featureset,split,model,auc,eer,n
+real_vs_allfake,all_trivial,speaker_disjoint,logreg,0.9867555293039418,0.02987935118766599,6794
+real_vs_allfake,all_trivial,speaker_disjoint,hgb,0.9999569309460079,0.00044160945501788484,6794
+real_vs_allfake,all_trivial,random,logreg,0.9992801315261316,0.000735986872344367,6794
+real_vs_allfake,all_trivial,random,hgb,0.9999837082854115,0.00014714537963507945,6794
+real_vs_allfake,no_samplerate_feats (16k-resampled bandwidth only),speaker_disjoint,logreg,0.9992424352716313,0.004710038677223714,6794
+real_vs_allfake,no_samplerate_feats (16k-resampled bandwidth only),speaker_disjoint,hgb,0.9999220077493101,0.00044160945501788484,6794
+real_vs_allfake,no_samplerate_feats (16k-resampled bandwidth only),random,logreg,0.9994252837704712,0.0008831322519794464,6794
+real_vs_allfake,no_samplerate_feats (16k-resampled bandwidth only),random,hgb,0.9999554144300222,0.00029437741732648215,6794
+real_vs_allfake,no_level_no_samplerate (as if loudness-normalised + resampled),speaker_disjoint,logreg,0.9642865684865553,0.07756840613649961,6794
+real_vs_allfake,no_level_no_samplerate (as if loudness-normalised + resampled),speaker_disjoint,hgb,0.966384993320397,0.08345595448302925,6794
+real_vs_allfake,no_level_no_samplerate (as if loudness-normalised + resampled),random,logreg,0.9772318955721893,0.061230502803908064,6794
+real_vs_allfake,no_level_no_samplerate (as if loudness-normalised + resampled),random,hgb,0.999907449195848,0.0032381515905913036,6794
+real_vs_allfake,silence_and_duration_only,speaker_disjoint,logreg,0.9314233204455472,0.13938766377506062,6794
+real_vs_allfake,silence_and_duration_only,speaker_disjoint,hgb,0.9728041888424632,0.0793346706404585,6794
+real_vs_allfake,silence_and_duration_only,random,logreg,0.9493246217722475,0.11495425147890641,6794
+real_vs_allfake,silence_and_duration_only,random,hgb,0.9986921566139855,0.013835738614344607,6794
+real_vs_allfake,bandwidth_only_16k,speaker_disjoint,logreg,0.5989801386667554,0.45510748718673977,6794
+real_vs_allfake,bandwidth_only_16k,speaker_disjoint,hgb,0.6486480736607345,0.39888157379349454,6794
+real_vs_allfake,bandwidth_only_16k,random,logreg,0.6157983876055408,0.4383279743991304,6794
+real_vs_allfake,bandwidth_only_16k,random,hgb,0.8094451735275584,0.27921693700513917,6794
+real_vs_allfake,level_only,speaker_disjoint,logreg,0.9994182644679092,0.0020610752115669912,6794
+real_vs_allfake,level_only,speaker_disjoint,hgb,0.9992288299567889,0.0035325290079177857,6794
+real_vs_allfake,level_only,random,logreg,0.9995900207355397,0.0008831322519794464,6794
+real_vs_allfake,level_only,random,hgb,0.9992465515293067,0.0005887548346529643,6794
+real_vs_vits,all_trivial,speaker_disjoint,logreg,0.9991682559754196,0.005445938891511758,5096
+real_vs_vits,all_trivial,speaker_disjoint,hgb,0.9998925440101605,0.00014714537963507945,5096
+real_vs_vits,all_trivial,random,logreg,0.9999705362608505,0.0002942907592701589,5096
+real_vs_vits,all_trivial,random,hgb,0.9999389060702929,0.00014714537963507945,5096
+real_vs_vits,no_samplerate_feats (16k-resampled bandwidth only),speaker_disjoint,logreg,0.9993743288333538,0.006181839105799802,5096
+real_vs_vits,no_samplerate_feats (16k-resampled bandwidth only),speaker_disjoint,hgb,0.9998994766546663,0.00014714537963507945,5096
+real_vs_vits,no_samplerate_feats (16k-resampled bandwidth only),random,logreg,0.9998538945170408,0.001618945808211167,5096
+real_vs_vits,no_samplerate_feats (16k-resampled bandwidth only),random,hgb,0.9999392527025182,0.00014714537963507945,5096
+real_vs_vits,no_level_no_samplerate (as if loudness-normalised + resampled),speaker_disjoint,logreg,0.9969555291652888,0.01589655385174263,5096
+real_vs_vits,no_level_no_samplerate (as if loudness-normalised + resampled),speaker_disjoint,hgb,0.9998963569646386,0.0035325290079177857,5096
+real_vs_vits,no_level_no_samplerate (as if loudness-normalised + resampled),random,logreg,0.9996322232089686,0.0016191191243238134,5096
+real_vs_vits,no_level_no_samplerate (as if loudness-normalised + resampled),random,hgb,0.9999967069938597,0.0005887548346529643,5096
+real_vs_vits,silence_and_duration_only,speaker_disjoint,logreg,0.9975751342679924,0.003679674387552865,5096
+real_vs_vits,silence_and_duration_only,speaker_disjoint,hgb,0.9993270135346017,0.00412128384257075,5096
+real_vs_vits,silence_and_duration_only,random,logreg,0.9988568069209977,0.0022077006428641312,5096
+real_vs_vits,silence_and_duration_only,random,hgb,0.9999802419631585,0.0022078739589767777,5096
+real_vs_vits,bandwidth_only_16k,speaker_disjoint,logreg,0.47041511288771687,0.4947012064881233,5096
+real_vs_vits,bandwidth_only_16k,speaker_disjoint,hgb,0.5400582064832705,0.44038861632041576,5096
+real_vs_vits,bandwidth_only_16k,random,logreg,0.5266756028454346,0.4851339837540409,5096
+real_vs_vits,bandwidth_only_16k,random,hgb,0.8054034417806912,0.2774506725011803,5096
+real_vs_vits,level_only,speaker_disjoint,logreg,0.999710042143546,0.00014714537963507945,5096
+real_vs_vits,level_only,speaker_disjoint,hgb,0.999933273296632,0.00014714537963507945,5096
+real_vs_vits,level_only,random,logreg,0.9997117753046725,0.00014714537963507945,5096
+real_vs_vits,level_only,random,hgb,0.9999441055536722,0.00014714537963507945,5096
+real_vs_tacotron,all_trivial,speaker_disjoint,logreg,0.986607170711518,0.015303466114273556,5096
+real_vs_tacotron,all_trivial,speaker_disjoint,hgb,0.9925474071562916,0.030026669883413716,5096
+real_vs_tacotron,all_trivial,random,logreg,0.9999842282337494,0.00044160945501788484,5096
+real_vs_tacotron,all_trivial,random,hgb,0.9999996533677747,0.00014714537963507945,5096
+real_vs_tacotron,no_samplerate_feats (16k-resampled bandwidth only),speaker_disjoint,logreg,0.9925420343567997,0.03812191887280749,5096
+real_vs_tacotron,no_samplerate_feats (16k-resampled bandwidth only),speaker_disjoint,hgb,0.9999431523150527,0.001618945808211167,5096
+real_vs_tacotron,no_samplerate_feats (16k-resampled bandwidth only),random,logreg,0.9992824712936522,0.001471973744688734,5096
+real_vs_tacotron,no_samplerate_feats (16k-resampled bandwidth only),random,hgb,0.9999727893703148,0.0010303642896708491,5096
+real_vs_tacotron,no_level_no_samplerate (as if loudness-normalised + resampled),speaker_disjoint,logreg,0.9081239154744253,0.15130999250581129,5096
+real_vs_tacotron,no_level_no_samplerate (as if loudness-normalised + resampled),speaker_disjoint,hgb,0.9753029738965137,0.07653812850488509,5096
+real_vs_tacotron,no_level_no_samplerate (as if loudness-normalised + resampled),random,logreg,0.9568649125689538,0.09022663508153828,5096
+real_vs_tacotron,no_level_no_samplerate (as if loudness-normalised + resampled),random,hgb,0.9998062325860636,0.005298793511876679,5096
+real_vs_tacotron,silence_and_duration_only,speaker_disjoint,logreg,0.8130480688772097,0.2574330081229796,5096
+real_vs_tacotron,silence_and_duration_only,speaker_disjoint,hgb,0.9718255594124168,0.0794819026781499,5096
+real_vs_tacotron,silence_and_duration_only,random,logreg,0.9010113688437251,0.1744185764369119,5096
+real_vs_tacotron,silence_and_duration_only,random,hgb,0.9981971657962732,0.01928159084780004,5096
+real_vs_tacotron,bandwidth_only_16k,speaker_disjoint,logreg,0.7466855026617888,0.3467767709267074,5096
+real_vs_tacotron,bandwidth_only_16k,speaker_disjoint,hgb,0.7934433301373842,0.27494850778293334,5096
+real_vs_tacotron,bandwidth_only_16k,random,logreg,0.7828486028294895,0.31733885587794664,5096
+real_vs_tacotron,bandwidth_only_16k,random,hgb,0.9364049454712847,0.13968204119238714,5096
+real_vs_tacotron,level_only,speaker_disjoint,logreg,0.9995523244810396,0.001471973744688734,5096
+real_vs_tacotron,level_only,speaker_disjoint,hgb,0.9987812410958846,0.0029437741732648215,5096
+real_vs_tacotron,level_only,random,logreg,0.9995341262892119,0.002355019338611857,5096
+real_vs_tacotron,level_only,random,hgb,0.9989955464691695,0.0011775096693059286,5096

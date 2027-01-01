@@ -1,0 +1,4 @@
+detector,condition,clip_id,lang,label,speaker,system,score_attention,score_top3,n_windows
+voxshield,clean,ur/Bonafide/Speaker_01/Part 1/499.wav,ur,real,Speaker_01,bonafide,0.0036301037511324297,0.021538246750604725,4
+voxshield,clean,ur/Bonafide/Speaker_02/Part 1/515.wav,ur,real,Speaker_02,bonafide,0.05298776607326323,0.11384698553233558,6
+voxshield,clean,ur/Bonafide/Speaker_03/Part 2/17.wav,ur,real,Speaker_03,bonafide,0.11059524630108353,0.16789842647629816,9

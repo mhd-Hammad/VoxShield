@@ -1,0 +1,14 @@
+{
+ "seed": 0,
+ "n_boot": 1000,
+ "n_csalt": {
+  "real_Part1": 1699,
+  "real_Part2": 1699,
+  "vits": 1698,
+  "tacotron": 1698
+ },
+ "n_indicsynth": {
+  "freevc24": 1000,
+  "xtts_v2": 1000
+ }
+}

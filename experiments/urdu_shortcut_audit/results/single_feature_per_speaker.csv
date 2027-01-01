@@ -1,0 +1,15 @@
+task,feature,min_spk_sep,median_spk_sep
+real_vs_vits,peak_dbfs,0.995,1.0
+real_vs_tacotron,peak_dbfs,0.92535,1.0
+real_vs_vits,rms_dbfs,0.6355999999999999,1.0
+real_vs_tacotron,rms_dbfs,0.5504500000000001,0.9965999999999999
+real_vs_vits,trail_sil_40_s,0.87745,0.995
+real_vs_tacotron,trail_sil_40_s,0.5547,0.8244499999999999
+real_vs_vits,lead_sil_40_s,0.5,0.602325
+real_vs_tacotron,lead_sil_40_s,0.505,0.923425
+real_vs_vits,e16_above_4k,0.5283488147809756,0.5903
+real_vs_tacotron,e16_above_4k,0.55965,0.97275
+real_vs_vits,spectral_hole_share,0.5038,0.6565000000000001
+real_vs_tacotron,spectral_hole_share,0.8480402010050251,1.0
+real_vs_vits,pause_level_dbfs,0.6997,0.9954999999999999
+real_vs_tacotron,pause_level_dbfs,0.5314,0.7216666666666667

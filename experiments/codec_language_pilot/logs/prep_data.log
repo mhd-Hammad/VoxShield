@@ -1,0 +1,22 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+itw 0
+itw 100
+itw 200
+itw 300
+itw 400
+itw 500
+itw 600
+itw 700
+lang  label  system  
+en    fake   itw_fake    400
+      real   itw_real    400
+ur    fake   Tacotron    200
+             VITS        200
+      real   bonafide    400
+dtype: int64
+lang  label
+en    fake     54
+      real     54
+ur    fake     17
+      real     17
+Name: speaker, dtype: int64

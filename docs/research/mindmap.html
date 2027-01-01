@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research mind map: Urdu deepfake detection under real channels</title>
+<style>
+  :root { --bg:#1c1d1f; --node:#2c4a3e; --node2:#2d3a33; --leaf:#253029; --line:#7f8c86; --text:#e6ece8; --muted:#a9b5ae; --link:#9fd3b8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  header { padding:16px 24px; border-bottom:1px solid #333; }
+  header h1 { margin:0 0 4px; font-size:18px; }
+  header p { margin:2px 0; color:var(--muted); font-size:13px; }
+  .bar { padding:8px 24px; display:flex; gap:8px; }
+  .bar button { background:#2f3a35; color:var(--text); border:1px solid #475a51; border-radius:6px; padding:6px 10px; cursor:pointer; }
+  .bar button:hover { background:#3a4a43; }
+  #map { padding:16px 24px 40px; overflow-x:auto; }
+  .tree, .tree ul { list-style:none; margin:0; padding:0; }
+  .tree ul { margin-left:28px; padding-left:18px; border-left:1px solid var(--line); }
+  .tree li { position:relative; margin:6px 0; }
+  .tree ul > li::before { content:""; position:absolute; left:-18px; top:16px; width:16px; border-top:1px solid var(--line); }
+  .box { display:inline-flex; align-items:center; gap:8px; max-width:760px; padding:7px 12px; border-radius:8px; background:var(--node); border:1px solid #3e6656; }
+  .box.lvl2 { background:var(--node2); border-color:#3d5047; }
+  .box.leaf { background:var(--leaf); border-color:#34413a; color:var(--text); }
+  .box .tog { cursor:pointer; user-select:none; color:var(--muted); font-weight:600; min-width:14px; }
+  .box .lab { white-space:normal; }
+  .collapsed > ul { display:none; }
+  a.cite { color:var(--link); text-decoration:none; border-bottom:1px dotted var(--link); }
+  a.cite:hover { color:#fff; }
+  .news { color:#e0b070; font-style:italic; }
+  #refs { padding:8px 24px 48px; border-top:1px solid #333; }
+  #refs h2 { font-size:16px; }
+  #refs ol { columns:2; column-gap:40px; padding-left:28px; color:var(--muted); }
+  #refs li { break-inside:avoid; margin:0 0 6px; }
+  #refs li:target { color:#fff; background:#2c4a3e; border-radius:4px; }
+  #refs a { color:var(--link); }
+  @media (max-width:900px){ #refs ol { columns:1; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Urdu audio deepfake detection under real transmission channels</h1>
+  <p>Nine-level literature map (BTAJI Crew Research Lab method). Built 31 Dec 2026 from <code>01-landscape-sweep.md</code>, <code>02-gap-validation.md</code> and <code>03-research-levels.md</code>.</p>
+  <p>Every paper below was opened and verified (arXiv API, ACL Anthology, ISCA, MDPI, Kaggle API). Summaries are mostly from abstracts. Items in <span class="news">orange italics</span> are news, used for motivation only. Click a node's arrow to expand it; click a [number] to jump to its reference.</p>
+</header>
+<div class="bar">
+  <button onclick="setAll(false)">Expand all</button>
+  <button onclick="setAll(true)">Collapse all</button>
+  <button onclick="levelOnly()">Show levels only</button>
+</div>
+<div id="map"></div>
+<div id="refs"><h2>References</h2><ol id="reflist"></ol></div>
+
+<script>
+const REFS = {
+ 1:["Munir et al. (2024). Deepfake Defense: Constructing and Evaluating a Specialized Urdu Deepfake Audio Dataset. Findings of ACL.","https://aclanthology.org/2024.findings-acl.861/"],
+ 2:["Hamza et al. (2025). MSS: A Multilingual Spoofed Speech Dataset with Code-Switching for Anti-Spoofing Measures. CBMI 2025. (Full text not read.)","https://doi.org/10.1109/CBMI66578.2025.11339326"],
+ 3:["Sharma et al. (2025). IndicSynth: A Large-Scale Multilingual Synthetic Speech Dataset for Low-Resource Indian Languages. ACL.","https://aclanthology.org/2025.acl-long.1070/"],
+ 4:["Müller et al. (2024). MLAAD: The Multi-Language Audio Anti-Spoofing Dataset. IJCNN.","https://arxiv.org/abs/2401.09512"],
+ 5:["ul Haq et al. (2026). UrduSpeech: A 156-Hour Urdu Speech Corpus with 12-Dimension Paralinguistic Annotations.","https://arxiv.org/abs/2605.17846"],
+ 6:["Sharif et al. (2024). From Statistical Methods to Pre-Trained Models: A Survey on ASR for Resource Scarce Urdu Language.","https://arxiv.org/abs/2411.14493"],
+ 7:["Ali et al. (2025). Collecting, Curating, and Annotating Good Quality Speech Deepfake Dataset for Famous Figures. Interspeech.","https://www.isca-archive.org/interspeech_2025/ali25_interspeech.html"],
+ 8:["Umar et al. (2026). Why Do Audio Deepfake Detectors Fail Out-of-Distribution? A Mechanistic Analysis Across Languages and Generators.","https://arxiv.org/abs/2612.06349"],
+ 9:["Marek et al. (2024). Are audio DeepFake detection models polyglots?","https://arxiv.org/abs/2412.17924"],
+ 10:["Liu et al. (2024). Towards Quantifying and Reducing Language Mismatch Effects in Cross-Lingual Speech Anti-Spoofing. SLT.","https://arxiv.org/abs/2409.08346"],
+ 11:["Borodin et al. (2026). When Spoof Detectors Travel: Evaluation Across 66 Languages (LRLspoof). Interspeech.","https://arxiv.org/abs/2603.02364"],
+ 12:["Kim et al. (2026). Language Orthogonalization for Zero-Shot Cross-Lingual Audio Deepfake Detection.","https://arxiv.org/abs/2609.16458"],
+ 13:["Wu et al. (2025). SEA-Spoof: Bridging the Gap in Multilingual Audio Deepfake Detection for South-East Asian.","https://arxiv.org/abs/2509.19865"],
+ 14:["Li et al. (2026). ML-ITW: A Multilingual In-the-Wild Benchmark for Speech Deepfake Detection.","https://arxiv.org/abs/2603.05852"],
+ 15:["Shi et al. (2025). Benchmarking Audio Deepfake Detection Robustness in Real-world Communication Scenarios (ADD-C). EUSIPCO.","https://arxiv.org/abs/2504.12423"],
+ 16:["Li et al. (2025). Measuring the Robustness of Audio Deepfake Detection under Real-World Corruption.","https://arxiv.org/abs/2503.17577"],
+ 17:["Wang et al. (2026). RealComm: Benchmarking and Adapting Audio Deepfake Detection over Real Communication Channels.","https://arxiv.org/abs/2610.27459"],
+ 18:["Abdullah, Khan, Malik (2026). Exposing and Mitigating Neural Codec Vulnerabilities in Audio Deepfake Detection.","https://arxiv.org/abs/2610.07216"],
+ 19:["Kim et al. (2026). Neural Audio Codec for Robust Audio Deepfake Detection.","https://arxiv.org/abs/2609.39651"],
+ 20:["Liu et al. (2023). ASVspoof 2021: Towards Spoofed and Deepfake Speech Detection in the Wild. IEEE/ACM TASLP.","https://arxiv.org/abs/2210.02437"],
+ 21:["Luong et al. (2026). RADAR Challenge 2026: Robust Audio Deepfake Recognition under Media Transformations.","https://arxiv.org/abs/2605.09568"],
+ 22:["Tak et al. (2022). Automatic speaker verification spoofing and deepfake detection using wav2vec 2.0 and data augmentation. Odyssey.","https://arxiv.org/abs/2202.12233"],
+ 23:["Babu et al. (2021). XLS-R: Self-supervised Cross-lingual Speech Representation Learning at Scale.","https://arxiv.org/abs/2111.09296"],
+ 24:["Chen et al. (2021). WavLM: Large-Scale Self-Supervised Pre-Training for Full Stack Speech Processing.","https://arxiv.org/abs/2110.13900"],
+ 25:["Borodin et al. (2026). AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks.","https://arxiv.org/abs/2612.23279"],
+ 26:["Tak et al. (2022). RawBoost: A Raw Data Boosting and Augmentation Method applied to ASV Anti-Spoofing. ICASSP.","https://arxiv.org/abs/2111.04433"],
+ 27:["Cohen et al. (2021). A Study On Data Augmentation In Voice Anti-Spoofing.","https://arxiv.org/abs/2110.10491"],
+ 28:["Zhou et al. (2026). When EER Hides Deployment Failure: Auditing Threshold Transfer and Unlabeled Score Calibration.","https://arxiv.org/abs/2606.21584"],
+ 29:["Kwok et al. (2025). Bona fide Cross Testing Reveals Weak Spot in Audio Deepfake Detection Systems. Interspeech.","https://arxiv.org/abs/2509.09204"],
+ 30:["Fursule et al. (2026). What You Train Is What You Get: Gender Bias, Training Composition, and Post-Hoc Mitigation.","https://arxiv.org/abs/2607.09891"],
+ 31:["Müller et al. (2026). Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets. AAAI 2027.","https://arxiv.org/abs/2612.07089"],
+ 32:["Li et al. (2024). A Survey on Speech Deepfake Detection. ACM Computing Surveys.","https://arxiv.org/abs/2404.13914"],
+ 33:["Pham et al. (2024). A Comprehensive Survey with Critical Analysis for Deepfake Speech Detection. Computer Science Review.","https://arxiv.org/abs/2409.15180"],
+ 34:["Müller et al. (2022). Does Audio Deepfake Detection Generalize? Interspeech.","https://arxiv.org/abs/2203.16263"],
+ 35:["Alavi et al. (2026). Training speech deepfake detectors against worst-case filters: Gains, Costs and Limits.","https://arxiv.org/abs/2611.28718"],
+};
+
+// Node helper: N(label, children, cls). Text with [n] becomes clickable citations.
+const N = (label, children=[], cls="") => ({label, children, cls});
+const L = (label) => N(label, [], "leaf");
+
+const TREE = N("Urdu deepfake detection under real transmission channels", [
+
+ N("Level 1: Research Motivation", [
+   N("Interest: Voice cloning fools people, and scams are rising", [
+     L("Support: Munir [1] (human AUC 0.63; 1 in 3 fakes judged real) · Ali [7] (61.9% human misclassification) · Müller [34] (real-world deepfakes break detectors)"),
+     L("<span class='news'>News: McAfee 2023 survey, 1 in 4 adults hit by or know an AI voice scam · NCCIA Pakistan warning on voice-clone scams</span>")
+   ]),
+   N("Preliminary Lit: Urdu and low-resource languages are under-served", [
+     L("Support: ul Haq [5] (230M speakers, critically under-resourced) · Sharif [6] (Urdu ASR survey) · Sharma [3] (datasets mostly English or Chinese) · Marek [9] (English-only training hurts) · Müller [4] (MLAAD: Urdu 2 TTS systems vs Hindi 11)")
+   ]),
+   N("Motivation: Multilingual detection × channel robustness, never combined for Urdu", [
+     L("Support: Borodin [11] (language is an independent domain shift) · Li [14] (ML-ITW: 14 languages, no Urdu) · Shi [15] (codec bank, English) · Abdullah [18] (compressed real speech called fake) · Luong [21] (RADAR: no Urdu)")
+   ])
+ ], ""),
+
+ N("Level 2: Search Strategy by Category", [
+   N("2.1 Deepfake detection overview", [L("Focus: where the field stands, SSL front-ends + graph back-ends"), L("Papers: Li [32] · Pham [33] · Borodin [25] · Müller [34]")]),
+   N("2.2 Multilingual / low-resource detection", [L("Focus: language as a domain shift"), L("Papers: Marek [9] · Liu [10] · Borodin [11] · Kim [12] · Wu [13]")]),
+   N("2.3 Channel and codec robustness", [L("Focus: distribution mismatch from transmission"), L("Papers: Shi [15] · Li [16] · Wang [17] · Abdullah [18] · Liu [20]")]),
+   N("2.4 Self-supervised front-ends", [L("Focus: representations that transfer across languages"), L("Papers: Tak [22] · Babu [23] · Chen [24] · Borodin [25]")]),
+   N("2.5 Robustness training", [L("Focus: augmentation for channels"), L("Papers: Tak [26] · Cohen [27] · Shi [15] · Alavi [35]")]),
+   N("2.6 Evaluation protocol", [L("Focus: deployment-faithful metrics"), L("Papers: Zhou [28] · Kwok [29] · Fursule [30] · Müller [31]")]),
+   N("2.7 Urdu resources", [L("Focus: what data exists"), L("Papers: Munir [1] · Hamza [2] · Sharma [3] · Müller [4] · ul Haq [5]")])
+ ]),
+
+ N("Level 3 & 4: Paper Selection & Extraction", [
+   N("Munir (2024) [1]: Urdu Deepfake Dataset", [
+     L("Selection: first peer-reviewed Urdu deepfake corpus"),
+     L("Problem: no Urdu deepfake data"),
+     L("Finding: AASIST-L EER 0.495 (VITS), 0.524 (Tacotron), chance level"),
+     L("Lesson: English-trained detectors fail on Urdu; authors list 2 TTS, gender imbalance, logical access only")
+   ]),
+   N("Umar (2026) [8]: Mechanistic OOD Analysis", [
+     L("Selection: only SSL-detector analysis on Urdu found"),
+     L("Problem: why detectors fail out of distribution"),
+     L("Finding: WavLM detector EER 1.00% on clean Urdu (Table 1); 'representation deficit'"),
+     L("Lesson: clean Urdu is near-solved; no codec or channel conditions tested")
+   ]),
+   N("Shi (2025) [15]: ADD-C Communication Benchmark", [
+     L("Selection: clearest channel-simulation protocol"),
+     L("Problem: codecs and packet loss degrade detection"),
+     L("Finding: 6 codecs (AMR-WB, EVS, IVAS, Opus, Speex, SILK) × 5 loss rates cut robustness"),
+     L("Lesson: reusable channel bank, never applied to a low-resource language")
+   ]),
+   N("Borodin (2026) [11]: LRLspoof, 66 Languages", [
+     L("Selection: largest low-resource benchmark"),
+     L("Problem: cross-lingual spoof detection"),
+     L("Finding: spoof rejection varies by language under threshold transfer"),
+     L("Lesson: use transferred thresholds; spoof-only, no Pakistani languages")
+   ])
+ ]),
+
+ N("Level 5: Intellectual Pathway Connections", [
+   N("Tak (2022) [22] & Babu (2021) [23] (SSL detectors)", [L("Influenced: scaled detector AASIST4, Borodin [25] → Urdu SSL analysis, Umar [8]")]),
+   N("Liu (2023) [20] (ASVspoof 2021 codec conditions)", [L("Influenced: codec bank ADD-C, Shi [15] → real calls, Wang [17] → media transforms, Luong [21]")]),
+   N("Müller (2024) [4] (MLAAD)", [L("Influenced: polyglot benchmark, Marek [9] → 66-language LRLspoof, Borodin [11] → SEA-Spoof, Wu [13]")]),
+   N("Munir (2024) [1] (Urdu data)", [L("Influenced: Urdu voice conversion, Hamza [2] → Urdu XTTS, Sharma [3] → Urdu SSL analysis, Umar [8]")]),
+   N("Zhou (2026) [28] (threshold transfer)", [L("Influenced our protocol together with Kwok [29] and Fursule [30]")])
+ ]),
+
+ N("Level 6: Evidence-Based Findings", [
+   N("Finding: Language is an independent domain shift", [L("Support: Borodin [11] · Marek [9] · Liu [10] · Wu [13]")]),
+   N("Finding: Codecs degrade detection; compressed real speech gets flagged", [L("Support: Shi [15] · Li [16] · Abdullah [18] · Kim [19]")]),
+   N("Finding: Multilingual SSL front-ends transfer best", [L("Support: Tak [22] · Borodin [25] · Babu [23] · Chen [24]")]),
+   N("Finding: EER hides deployment failure", [L("Support: Zhou [28] · Fursule [30] · Borodin [11] · Kwok [29]")]),
+   N("Finding: Clean Urdu is near-solved by SSL; lightweight English-trained detectors are at chance", [L("Support: Umar [8] (EER 1.00%) · Munir [1] (EER ~0.5) · Marek [9] (target-language data matters)")]),
+   N("Finding: Codec augmentation helps on English data", [L("Support: Shi [15] · Tak [26] · Cohen [27] · Alavi [35]")])
+ ]),
+
+ N("Level 7 & 8: Gap Discovery & RQ Lineage", [
+   N("Gap: No Urdu evaluation after real transmission channels", [
+     L("Exposed by: Munir [1] · Umar [8] · Li [14] · Luong [21] · Shi [15]"),
+     L("RQ1: How much do detectors degrade on real and fake Urdu speech after Opus and phone codecs, compared with English?")
+   ]),
+   N("Gap: False alarms on compressed real speech unmeasured for low-resource languages", [
+     L("Exposed by: Borodin [11] (spoof-only) · Sharma [3] (synthetic only) · Abdullah [18] (English) · Kwok [29]"),
+     L("RQ2: At a transferred threshold, is compressed genuine Urdu flagged as fake more often than English?")
+   ]),
+   N("Gap: Channel-robustness training never tested across languages", [
+     L("Exposed by: Shi [15] · Tak [26] · Cohen [27] · Alavi [35]"),
+     L("RQ3: Does codec augmentation learned on English transfer to Urdu?")
+   ]),
+   N("Gap: Saraiki, Pashto, Sindhi have no anti-spoofing data", [
+     L("Exposed by: Müller [4] · Borodin [11] · Sharma [3] · Wu [13] (language lists)"),
+     L("RQ4 (future): Can cross-language voice conversion build a Saraiki benchmark?")
+   ])
+ ]),
+
+ N("Level 9: Literature-Inspired Methodology", [
+   N("Component: Urdu Evaluation Set (C1)", [L("Inspired by: Munir [1] · Hamza [2] · Sharma [3] · Müller [4] · ul Haq [5]"), L("RQ addressed: RQ1, RQ2")]),
+   N("Component: Channel Bank, Opus / AMR-WB / SILK / packet loss (C2)", [L("Inspired by: Shi [15] · Liu [20] · Wang [17] · Luong [21]"), L("RQ addressed: RQ1, RQ2")]),
+   N("Component: Matched English Control (C3)", [L("Inspired by: Liu [10] · Borodin [11] · Müller [34] · Kim [12]"), L("RQ addressed: RQ1")]),
+   N("Component: Detector Panel (C4)", [L("Inspired by: Tak [22] · Borodin [25] · Umar [8] · Chen [24]"), L("RQ addressed: RQ1")]),
+   N("Component: Transferred-Threshold Protocol (C5)", [L("Inspired by: Zhou [28] · Kwok [29] · Fursule [30] · Borodin [11]"), L("RQ addressed: RQ2")]),
+   N("Component: Augmentation Transfer (C6)", [L("Inspired by: Tak [26] · Shi [15] · Cohen [27] · Alavi [35]"), L("RQ addressed: RQ3")])
+ ])
+]);
+
+function cite(text){
+  return text.replace(/\[(\d+)\]/g, (m,n)=> REFS[n] ? `<a class="cite" href="#ref-${n}" title="${REFS[n][0].replace(/"/g,'&quot;')}">[${n}]</a>` : m);
+}
+function render(node, depth){
+  const li = document.createElement('li');
+  const has = node.children.length>0;
+  const box = document.createElement('span');
+  box.className = 'box ' + (node.cls==='leaf' ? 'leaf' : (depth>=2 ? 'lvl2' : ''));
+  box.innerHTML = (has ? '<span class="tog">▸</span>' : '') + '<span class="lab">'+cite(node.label)+'</span>';
+  li.appendChild(box);
+  if(has){
+    const ul = document.createElement('ul');
+    node.children.forEach(c=>ul.appendChild(render(c, depth+1)));
+    li.appendChild(ul);
+    li.classList.add('collapsed');
+    li.dataset.depth = depth;
+    box.querySelector('.tog').onclick = ()=>{ li.classList.toggle('collapsed'); sync(li); };
+  }
+  return li;
+}
+function sync(li){ const t=li.querySelector(':scope > .box .tog'); if(t) t.textContent = li.classList.contains('collapsed') ? '▸' : '▾'; }
+function setAll(collapse){ document.querySelectorAll('#map li[data-depth]').forEach(li=>{ li.classList.toggle('collapsed', collapse); sync(li); }); if(collapse){ const r=document.querySelector('#map > ul > li'); r.classList.remove('collapsed'); sync(r);} }
+function levelOnly(){ document.querySelectorAll('#map li[data-depth]').forEach(li=>{ li.classList.toggle('collapsed', li.dataset.depth!=='0'); sync(li); }); }
+
+const root = document.createElement('ul'); root.className='tree';
+root.appendChild(render(TREE,0));
+document.getElementById('map').appendChild(root);
+levelOnly();
+
+const ol = document.getElementById('reflist');
+Object.keys(REFS).map(Number).sort((a,b)=>a-b).forEach(n=>{
+  const li=document.createElement('li'); li.id='ref-'+n; li.value=n;
+  li.innerHTML = REFS[n][0] + ' <a href="'+REFS[n][1]+'" target="_blank" rel="noopener">link</a>';
+  ol.appendChild(li);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+{
+ "speakers": {
+  "real": [
+   "Speaker_01",
+   "Speaker_02",
+   "Speaker_03",
+   "Speaker_04",
+   "Speaker_05",
+   "Speaker_06",
+   "Speaker_07",
+   "Speaker_08",
+   "Speaker_09",
+   "Speaker_10",
+   "Speaker_11",
+   "Speaker_12",
+   "Speaker_13",
+   "Speaker_14",
+   "Speaker_15",
+   "Speaker_16",
+   "Speaker_17"
+  ],
+  "vits": [
+   "Speaker_01",
+   "Speaker_02",
+   "Speaker_03",
+   "Speaker_04",
+   "Speaker_05",
+   "Speaker_06",
+   "Speaker_07",
+   "Speaker_08",
+   "Speaker_09",
+   "Speaker_10",
+   "Speaker_11",
+   "Speaker_12",
+   "Speaker_13",
+   "Speaker_14",
+   "Speaker_15",
+   "Speaker_16",
+   "Speaker_17"
+  ],
+  "tacotron": [
+   "Speaker_01",
+   "Speaker_02",
+   "Speaker_03",
+   "Speaker_04",
+   "Speaker_05",
+   "Speaker_06",
+   "Speaker_07",
+   "Speaker_08",
+   "Speaker_09",
+   "Speaker_10",
+   "Speaker_11",
+   "Speaker_12",
+   "Speaker_13",
+   "Speaker_14",
+   "Speaker_15",
+   "Speaker_16",
+   "Speaker_17"
+  ]
+ },
+ "mean_shared_utt_ids_per_speaker": {
+  "realPart1 & realPart2": 64.94117647058823,
+  "realPart1 & vitsspoof": 64.94117647058823,
+  "realPart1 & tacotronspoof": 64.94117647058823,
+  "realPart2 & vitsspoof": 99.82352941176471,
+  "realPart2 & tacotronspoof": 99.82352941176471,
+  "tacotronspoof & vitsspoof": 99.76470588235294
+ },
+ "duration_correlation": {
+  "real_Part2~vits": {
+   "n_pairs": 1697,
+   "r": 0.8686521157161069,
+   "r_shuffled": -0.007402721584387773
+  },
+  "real_Part2~tacotron": {
+   "n_pairs": 1697,
+   "r": 0.00389991221953187,
+   "r_shuffled": -0.008817099755956188
+  },
+  "vits~tacotron": {
+   "n_pairs": 1696,
+   "r": 0.035640457649702355,
+   "r_shuffled": -0.030466278220451903
+  },
+  "real_Part1~real_Part2": {
+   "n_pairs": 1104,
+   "r": 0.14131483625874675,
+   "r_shuffled": -0.00040690002024841283
+  },
+  "real_Part1~vits": {
+   "n_pairs": 1104,
+   "r": 0.21178869673368578,
+   "r_shuffled": -0.011325812141468295
+  },
+  "real_Part2 across speakers (mean pairwise r of durations by utt_id)": 0.9384931263285674
+ }
+}
