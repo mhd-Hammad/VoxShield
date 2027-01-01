@@ -1,0 +1,9 @@
+clean 1600 clips 354.9 s
+opus16 1600 clips 346.2 s
+opus24 1600 clips 536.1 s
+mp3_32 1600 clips 223.5 s
+tel_g711 600 clips 52.5 s
+amrnb_12k2 1600 clips 163.2 s
+amrwb_12k65 1600 clips 162.2 s
+opus16_loss5 1600 clips 161.9 s
+opus16_loss10 1600 clips 162.8 s

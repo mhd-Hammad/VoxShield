@@ -1,0 +1,13 @@
+featureset,split,model,auc,eer
+all_trivial,official Train->Eval (speaker-disjoint),logreg,0.968938888888889,0.09000000000000002
+all_trivial,official Train->Eval (speaker-disjoint),hgb,0.9988277777777778,0.006666666666666689
+no_samplerate_feats (16k-resampled bandwidth only),official Train->Eval (speaker-disjoint),logreg,0.9058611111111111,0.14
+no_samplerate_feats (16k-resampled bandwidth only),official Train->Eval (speaker-disjoint),hgb,0.9963166666666666,0.019166666666666676
+no_level_no_samplerate (as if loudness-normalised + resampled),official Train->Eval (speaker-disjoint),logreg,0.8399972222222221,0.21583333333333332
+no_level_no_samplerate (as if loudness-normalised + resampled),official Train->Eval (speaker-disjoint),hgb,0.9781722222222221,0.06583333333333333
+silence_and_duration_only,official Train->Eval (speaker-disjoint),logreg,0.6628138888888889,0.3716666666666667
+silence_and_duration_only,official Train->Eval (speaker-disjoint),hgb,0.909451388888889,0.18166666666666664
+bandwidth_only_16k,official Train->Eval (speaker-disjoint),logreg,0.5897138888888889,0.4208333333333333
+bandwidth_only_16k,official Train->Eval (speaker-disjoint),hgb,0.7321527777777779,0.3433333333333333
+level_only,official Train->Eval (speaker-disjoint),logreg,0.8920000000000001,0.15666666666666665
+level_only,official Train->Eval (speaker-disjoint),hgb,0.9199805555555555,0.15333333333333332

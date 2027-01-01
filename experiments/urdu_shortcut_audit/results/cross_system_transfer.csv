@@ -1,0 +1,13 @@
+train,test,featureset,model,auc,eer
+vits,tacotron,all_trivial,logreg,0.6850023452157599,0.3832446060037524
+vits,tacotron,all_trivial,hgb,0.9917784552845528,0.013754299562226412
+vits,tacotron,no_samplerate_feats (16k-resampled bandwidth only),logreg,0.8531246091307066,0.2388246560350219
+vits,tacotron,no_samplerate_feats (16k-resampled bandwidth only),hgb,0.9921790963101939,0.013754299562226412
+vits,tacotron,no_level_no_samplerate (as if loudness-normalised + resampled),logreg,0.5641408692933083,0.4563926672920575
+vits,tacotron,no_level_no_samplerate (as if loudness-normalised + resampled),hgb,0.5616713570981864,0.4129412914321451
+tacotron,vits,all_trivial,logreg,0.711972673784695,0.3794181438492925
+tacotron,vits,all_trivial,hgb,1.0,0.0
+tacotron,vits,no_samplerate_feats (16k-resampled bandwidth only),logreg,0.9982850670905862,0.01595255482736783
+tacotron,vits,no_samplerate_feats (16k-resampled bandwidth only),hgb,1.0,0.0
+tacotron,vits,no_level_no_samplerate (as if loudness-normalised + resampled),logreg,0.9139527912078966,0.17360036505920085
+tacotron,vits,no_level_no_samplerate (as if loudness-normalised + resampled),hgb,0.5407353312967037,0.47638425455208633

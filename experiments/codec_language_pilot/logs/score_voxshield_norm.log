@@ -1,0 +1,199 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798753519.134699       4 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798753521.486357       4 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1798753523.034952       4 cuda_platform.cc:57] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+=== Source Location Trace: ===
+external/xla/xla/stream_executor/cuda/cuda_status.cc:50
+
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/layers/layer.py:443: UserWarning: `build()` was called on layer 'attn_pool', however the layer does not have a `build()` method implemented and it looks like it has unbuilt state. This will cause the layer to be marked as built, despite not being actually built, which may cause failures down the line. Make sure to implement a proper `build()` method.
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+clean 1600 clips 170.9 s
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+opus16 1600 clips 165.6 s
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+opus24 1600 clips 164.6 s
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+mp3_32 1600 clips 163.7 s
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+tel_g711 1600 clips 163.8 s
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+amrnb_12k2 1600 clips 167.6 s
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+amrwb_12k65 1600 clips 167.5 s
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+opus16_loss5 1600 clips 167.4 s
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+/projects/sandbox/experiments/venv/lib/python3.12/site-packages/keras/src/ops/nn.py:949: UserWarning: You are using a softmax over axis -1 of a tensor of shape (1, 1). This axis has size 1. The softmax operation will always return the value 1, which is likely not what you intended. Did you mean to use a sigmoid instead?
+  warnings.warn(
+opus16_loss10 1600 clips 169.9 s

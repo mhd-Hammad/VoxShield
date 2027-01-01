@@ -1,0 +1,9 @@
+detector,condition,clip_id,lang,label,speaker,system,logit_fake,logit_real,score,p_fake
+antideepfake_mms300m,clean,ur/Bonafide/Speaker_01/Part 1/499.wav,ur,real,Speaker_01,bonafide,-3.7686932,3.7273235,-7.4960165,0.0005549838
+antideepfake_mms300m,clean,ur/Bonafide/Speaker_02/Part 1/515.wav,ur,real,Speaker_02,bonafide,-3.7875514,3.7594924,-7.547044,0.0005273894
+antideepfake_mms300m,clean,ur/Spoofed_TTS/Speaker_01/103.wav,ur,fake,Speaker_01,VITS,3.4181561,-3.5112567,6.929413,0.99902236
+antideepfake_mms300m,clean,ur/Spoofed_TTS/Speaker_02/288.wav,ur,fake,Speaker_02,VITS,1.079317,-1.2406693,2.3199863,0.9105188
+antideepfake_mms300m,clean,en/24314.wav,en,real,2Pac,itw_real,-1.2353405,1.1098081,-2.3451486,0.087452166
+antideepfake_mms300m,clean,en/9967.wav,en,real,Adam Driver,itw_real,-3.8740237,3.891572,-7.7655954,0.0004238973
+antideepfake_mms300m,clean,en/7414.wav,en,fake,2Pac,itw_fake,1.7516712,-1.8427689,3.59444,0.9732587
+antideepfake_mms300m,clean,en/23315.wav,en,fake,Adam Driver,itw_fake,1.8474864,-1.9087646,3.7562509,0.97716254

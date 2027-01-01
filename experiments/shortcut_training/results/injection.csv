@@ -1,0 +1,9 @@
+features,model,train,real_flagged_norm,real_flagged_injected,fake_detected_norm,fake_detected_injected
+LFCC,logreg,orig,3.7,88.2,42.8,94.8
+LFCC,logreg,norm,26.9,95.4,73.3,99.2
+LFCC,gbdt,orig,3.3,90.1,38.8,92.9
+LFCC,gbdt,norm,25.4,82.3,75.2,96.3
+logmel,logreg,orig,13.8,71.3,30.4,82.4
+logmel,logreg,norm,37.4,68.7,62.5,82.3
+logmel,gbdt,orig,0.0,87.7,1.9,87.1
+logmel,gbdt,norm,34.9,79.5,65.2,94.8

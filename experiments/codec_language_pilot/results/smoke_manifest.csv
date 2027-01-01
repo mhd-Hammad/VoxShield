@@ -1,0 +1,9 @@
+lang,clip_id,wav,speaker,label,system,dur,sr
+ur,ur/Bonafide/Speaker_01/Part 1/499.wav,/projects/sandbox/experiments/data/urdu/Bonafide/Speaker_01/Part 1/499.wav,Speaker_01,real,bonafide,5.0028125,16000
+ur,ur/Bonafide/Speaker_02/Part 1/515.wav,/projects/sandbox/experiments/data/urdu/Bonafide/Speaker_02/Part 1/515.wav,Speaker_02,real,bonafide,6.282375,16000
+ur,ur/Spoofed_TTS/Speaker_01/103.wav,/projects/sandbox/experiments/data/urdu/Spoofed_TTS/Speaker_01/103.wav,Speaker_01,fake,VITS,14.113,16000
+ur,ur/Spoofed_TTS/Speaker_02/288.wav,/projects/sandbox/experiments/data/urdu/Spoofed_TTS/Speaker_02/288.wav,Speaker_02,fake,VITS,6.881,16000
+en,en/24314.wav,/projects/sandbox/experiments/data/itw/24314.wav,2Pac,real,itw_real,1.0710625,16000
+en,en/9967.wav,/projects/sandbox/experiments/data/itw/9967.wav,Adam Driver,real,itw_real,3.049,16000
+en,en/7414.wav,/projects/sandbox/experiments/data/itw/7414.wav,2Pac,fake,itw_fake,2.061,16000
+en,en/23315.wav,/projects/sandbox/experiments/data/itw/23315.wav,Adam Driver,fake,itw_fake,1.9360625,16000
