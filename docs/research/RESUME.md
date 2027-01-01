@@ -23,6 +23,8 @@ Nothing in this work has been committed or pushed (user's instruction: **do not 
 | `05-lit-review-round3.md` | Full-text codec-paper language check, WhatsApp/AMR parameters, Pakistani-language resources, access audit | Done (written by a sub-agent) |
 | `06-pilot-codec-language.md` | Codec × language pilot report (original + normalized) | Done |
 | `07-urdu-shortcut-audit.md` | Shortcut audit of CSALT, IndicSynth (sample) and MSS (sample) | Done (written by a sub-agent) |
+| `08-shortcut-audit-novelty.md` | Novelty check of the shortcut audit (no prior Urdu audit found) | Done |
+| `09-shortcut-training-test.md` | Training test: shortcut-trained detectors collapse (3.5% → 31.4% EER) and injection flips real → fake | Done |
 | `RESUME.md` | This file | — |
 
 Also in the repo (uncommitted): `docs/related_work.md` (early shortcut review) and `target.md` (Interspeech 2027 deadline 9 Feb 2027, Speech Anti-Spoofing Arena).
@@ -185,6 +187,7 @@ The analysis can be rerun from these CSVs alone, without any audio. Only step 9 
 - **CSALT shortcuts** inflate clean Urdu results; that's why the normalized run exists.
 
 ## 9. Next steps (in order)
+0. Current direction: **dataset-audit paper on Urdu deepfake datasets** (files 07, 08, 09). Rerun: `cd /projects/sandbox/experiments/shortcut_training && ../venv/bin/python run.py features` (resumable, about 55 min in two chunks; needs the CSALT + MSS audio in data/audit) then `run.py eval` (about 5 min). Next additions: speaker-fold CV, one small CNN, MSS with its own train split.
 1. ~~Pilot~~ done. Result: the strong detector degrades *less* on Urdu; the comparison is confounded by generators, so a generator-matched set (MSS en+ur, or XTTS v2 en+ur) is needed.
 2. Update `03-research-levels.md` and the mind map with round-3 papers, the shortcut audit, and pilot results.
 3. Decide the paper angle:
