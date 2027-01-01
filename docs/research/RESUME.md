@@ -21,7 +21,7 @@ Nothing in this work has been committed or pushed (user's instruction: **do not 
 | `03-research-levels.md` | The nine levels (motivation → methodology), RQ1–RQ4, hypotheses H1–H3 | Done; needs update with round-3 and audit findings |
 | `04-mindmap.md` + `mindmap.html` | Mind map, 35 references, 3–5 papers per node | Done; needs the new Urdu papers from rounds 2–3 |
 | `05-lit-review-round3.md` | Full-text codec-paper language check, WhatsApp/AMR parameters, Pakistani-language resources, access audit | Done (written by a sub-agent) |
-| `06-pilot-codec-language.md` | Codec × language pilot report | **Not written yet** (see section 4) |
+| `06-pilot-codec-language.md` | Codec × language pilot report (original + normalized) | Done |
 | `07-urdu-shortcut-audit.md` | Shortcut audit of CSALT, IndicSynth (sample) and MSS (sample) | Done (written by a sub-agent) |
 | `RESUME.md` | This file | — |
 
@@ -70,9 +70,9 @@ Live working copy (same files plus data, models, venv): `/projects/sandbox/exper
 | 6. normalize | `data/conditions_norm/clean`, `results/normalize_log.csv` | Done |
 | 7. make_conditions (normalized) | `data/conditions_norm/` (3.0 GB) | Done |
 | 8. VoxShield on normalized | `results/scores_voxshield_norm.csv` (14,400 rows) | Done |
-| 9. AntiDeepfake on normalized, **6 conditions only** (clean, opus16, mp3_32, tel_g711, amrwb_12k65, opus16_loss10) | `results/scores_antideepfake_norm.csv` | **Partial: 2,525 of 9,600 rows** (clean done, opus16 925/1600). The last chunk was interrupted by the user. |
-| 10. analyze normalized | `metrics_norm.csv` etc. | Not run |
-| 11. write `06-pilot-codec-language.md` | report | Not written |
+| 9. AntiDeepfake on normalized, **6 conditions only** (clean, opus16, mp3_32, tel_g711, amrwb_12k65, opus16_loss10) | `results/scores_antideepfake_norm.csv` | Done (9,600 rows) |
+| 10. analyze normalized | `metrics_norm.csv` etc. | Done |
+| 11. write `06-pilot-codec-language.md` | report | Done |
 
 **Normalization check** (from `normalize_log.csv`, Urdu): peak-level AUC fell from 0.995 to 0.61 and loudness AUC from 0.935 to 0.57. Duration after trim gives AUC 0.55. The amount of silence trimmed still differs by class (AUC 0.81). That is a property of the original files, not of the normalized audio.
 
@@ -185,7 +185,7 @@ The analysis can be rerun from these CSVs alone, without any audio. Only step 9 
 - **CSALT shortcuts** inflate clean Urdu results; that's why the normalized run exists.
 
 ## 9. Next steps (in order)
-1. Finish step 9 and step 10, then write `06-pilot-codec-language.md`.
+1. ~~Pilot~~ done. Result: the strong detector degrades *less* on Urdu; the comparison is confounded by generators, so a generator-matched set (MSS en+ur, or XTTS v2 en+ur) is needed.
 2. Update `03-research-levels.md` and the mind map with round-3 papers, the shortcut audit, and pilot results.
 3. Decide the paper angle:
    - (a) Urdu × channel benchmark;
